@@ -12,6 +12,9 @@ headings. The container tutorials are short notes that point to
 
 ## Build and test
 
+For navigation changes, open the rendered page locally and check the menu link and existing fragment
+identifiers before publishing.
+
 - Run `mvn site` to render the site into `target/site`. The reports configured in the POM are the
   `maven-project-info-reports-plugin` team, issue-management, licenses and scm reports.
 - The site is the organization page, so `maven-scm-publish-plugin` publishes it to the `master`
@@ -26,8 +29,7 @@ headings. The container tutorials are short notes that point to
 
 ## Documentation updates
 
-A change that users or contributors can notice ships with the documentation it affects, in the
-same pull request. A refactor with no visible effect needs none.
+Update affected docs in the same PR for user or contributor changes. Internal refactors need no docs.
 
 - A library gets a new site, is retired, or changes its one-line description: the matching entry in
   `src/site/markdown/index.md`, under Libraries, Components, Tooling or Retired.
